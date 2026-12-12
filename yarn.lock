@@ -14139,11 +14139,11 @@ __metadata:
   linkType: hard
 
 "h3@npm:^2.0.0, h3@npm:^2.0.8":
-  version: 2.0.8
-  resolution: "h3@npm:2.0.8"
+  version: 2.1.0
+  resolution: "h3@npm:2.1.0"
   dependencies:
     rou3: "npm:^1.0.0"
-    srvx: "npm:^1.0.6"
+    srvx: "npm:^1.0.9"
   peerDependencies:
     crossws: ^0.4.12
     ocache: ">=0.3.0"
@@ -14154,7 +14154,7 @@ __metadata:
       optional: true
   bin:
     h3: ./bin/h3.mjs
-  checksum: 10c0/6c6eb291ae0662442c4fe85a6f60e0b397e64e90771f5545ea70fe5cf572403eac4f670f5ab75e1c8fd2c071ef31c9d33a169f8a0c33348f02a438464520ac17
+  checksum: 10c0/ec8839385dab7727495aa24da97bf8362c165ed349e0b4afba052bda8658c2932a14cb5e7ba0a3e4fc7c7d1b1077370e3fbe861435eba008ff8a9b0083e6c360
   languageName: node
   linkType: hard
 
@@ -21281,12 +21281,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"srvx@npm:^1.0.6":
-  version: 1.0.6
-  resolution: "srvx@npm:1.0.6"
+"srvx@npm:^1.0.9":
+  version: 1.0.9
+  resolution: "srvx@npm:1.0.9"
   bin:
     srvx: ./bin/srvx.mjs
-  checksum: 10c0/6fdda453c495024e1d92953047feba6e36ae13040bf0fe6cb54bd106370e9d0c3613bbd115372d0e670468e368fcd422cbc9aff71f716e1f0516ce6eca764a6e
+  checksum: 10c0/d8ee72c71fb5e18ad5b63dd7cef6df4ccf51d302405a7e4dca4b8d20e48ad1b309252ed2f86d20a9112ba3b1b5ce1878c32ff274af39c3e00a42f323aee83f0e
   languageName: node
   linkType: hard
 
