@@ -4351,8 +4351,8 @@ __metadata:
   linkType: hard
 
 "@nestjs/common@npm:^12.0.0":
-  version: 12.6.3
-  resolution: "@nestjs/common@npm:12.6.3"
+  version: 12.7.0
+  resolution: "@nestjs/common@npm:12.7.0"
   dependencies:
     "@standard-schema/spec": "npm:1.1.0"
     file-type: "npm:22.3.0"
@@ -4370,7 +4370,7 @@ __metadata:
       optional: true
     class-validator:
       optional: true
-  checksum: 10c0/a114e0b63ff337b70c9492acb00acb585445c905d9b08320f5e71a53f43d865f852e02304ce54598df63ffa046d16adce117839641a7e9ef3805eb14e25d119c
+  checksum: 10c0/7fa38fc81bda2198889c7352172622e4c2e455bcd2999f44d8c7861c80f1f42115ddc5f9537e15e359dcc47aec75c2e0dd10dc996564ce68decf68460fff3acb
   languageName: node
   linkType: hard
 
@@ -4390,9 +4390,10 @@ __metadata:
   linkType: hard
 
 "@nestjs/core@npm:^12.0.0":
-  version: 12.6.3
-  resolution: "@nestjs/core@npm:12.6.3"
+  version: 12.7.0
+  resolution: "@nestjs/core@npm:12.7.0"
   dependencies:
+    "@standard-schema/spec": "npm:1.1.0"
     fast-safe-stringify: "npm:2.1.1"
     iterare: "npm:1.2.1"
     path-to-regexp: "npm:8.4.2"
@@ -4412,7 +4413,7 @@ __metadata:
       optional: true
     "@nestjs/websockets":
       optional: true
-  checksum: 10c0/990c61d0c531b2ce30ce9a50ffad993702b9090bf00e965cf10b4338352f474e7c7dc6d194552a519d0f98091001d0eea6fae62fc49251339df466d460d269f6
+  checksum: 10c0/72d817a88410449908129fa5fb817fc490b03d23182ceb79c8742dc9b485f5606095257a8118dbf9f135108df505cf0155c08205b8b9d8f55f8482b60f8b9a5a
   languageName: node
   linkType: hard
 
@@ -4429,8 +4430,8 @@ __metadata:
   linkType: hard
 
 "@nestjs/platform-express@npm:^12.0.0":
-  version: 12.6.3
-  resolution: "@nestjs/platform-express@npm:12.6.3"
+  version: 12.7.0
+  resolution: "@nestjs/platform-express@npm:12.7.0"
   dependencies:
     cors: "npm:2.8.6"
     express: "npm:5.3.0"
@@ -4441,13 +4442,13 @@ __metadata:
     "@nestjs/common": ^12.0.0
     "@nestjs/core": ^12.0.0
     rxjs: ^7.1.0
-  checksum: 10c0/82a4520d6a8ad382c1d11393871821bbbf4ae4bac976a3e556fcd7e6a1b418d22170ad321f66fb0170795179fa58c883b6a6eb6c8fab0c8caad28cc8955a360c
+  checksum: 10c0/e447aa9a42128e52c81fd3587ff2f3de3d8e6cf13ba83b4a1f88057a2ca35925156364540b0dedc1255811b239796632e31153fe53d95ba88b0bb9433408eaf2
   languageName: node
   linkType: hard
 
 "@nestjs/platform-fastify@npm:^12.0.0":
-  version: 12.6.3
-  resolution: "@nestjs/platform-fastify@npm:12.6.3"
+  version: 12.7.0
+  resolution: "@nestjs/platform-fastify@npm:12.7.0"
   dependencies:
     "@fastify/cors": "npm:11.4.3"
     "@fastify/formbody": "npm:9.0.2"
@@ -4472,13 +4473,13 @@ __metadata:
       optional: true
     "@fastify/view":
       optional: true
-  checksum: 10c0/685d9b3edaa56c13e0a48f25c63b8d640ab73d288cc81ecabbff826dd10d8007c4cb5de6565cc3ed312d743969e30ecf5178c4ec52ff474674c824a4c1d3378d
+  checksum: 10c0/36dd20e2a6fb80c18125baf969117729c0400d0b093a556c2f0a20330c8cd865b8bc1fb7922bc488b0c50b1b930485e333672e419a6e3b0c0642f52dee9e18ab
   languageName: node
   linkType: hard
 
 "@nestjs/platform-socket.io@npm:^12.0.0":
-  version: 12.6.3
-  resolution: "@nestjs/platform-socket.io@npm:12.6.3"
+  version: 12.7.0
+  resolution: "@nestjs/platform-socket.io@npm:12.7.0"
   dependencies:
     socket.io: "npm:4.8.4"
     tslib: "npm:2.9.1"
@@ -4486,7 +4487,7 @@ __metadata:
     "@nestjs/common": ^12.0.0
     "@nestjs/websockets": ^12.0.0
     rxjs: ^7.1.0
-  checksum: 10c0/c3188f897023375e9c9e8b2a523ec832b507fe794bf3575e40499dbb961c45476c6065c4a6d05c301b4a7c9abc034cc010d3eb98bbb2bf496fbad5e601936fdc
+  checksum: 10c0/605a5ee2a6b6a1b00da9c63bba35a3fcba4b4fa56f6418fd3eef2198f2714d83a1593198042e96de76cf75a8c1e9ce053720f093e9e91d1f414cc448c3262396
   languageName: node
   linkType: hard
 
@@ -4510,8 +4511,8 @@ __metadata:
   linkType: hard
 
 "@nestjs/testing@npm:^12.0.0":
-  version: 12.6.3
-  resolution: "@nestjs/testing@npm:12.6.3"
+  version: 12.7.0
+  resolution: "@nestjs/testing@npm:12.7.0"
   dependencies:
     tslib: "npm:2.9.1"
   peerDependencies:
@@ -4524,13 +4525,13 @@ __metadata:
       optional: true
     "@nestjs/platform-express":
       optional: true
-  checksum: 10c0/5a34cb732dfa27247d5c096bcd73631fb210b5d4e37c9d2ebd7fc14b6620c0dd70b72b98d21d5ddd7d7817cdcb65f51081626955e45a1589254ec25fd9cfbbd0
+  checksum: 10c0/9773757f461a7fda6b5faf6093224a35447c918f1e75fe015de3bc40a83e1ef27cc75290c29d13f1f605d9bb9bb8d5179ffc384a4fbd45c88cca4ca14837f5c2
   languageName: node
   linkType: hard
 
 "@nestjs/websockets@npm:^12.0.0":
-  version: 12.6.3
-  resolution: "@nestjs/websockets@npm:12.6.3"
+  version: 12.7.0
+  resolution: "@nestjs/websockets@npm:12.7.0"
   dependencies:
     iterare: "npm:1.2.1"
     object-hash: "npm:3.0.0"
@@ -4544,7 +4545,7 @@ __metadata:
   peerDependenciesMeta:
     "@nestjs/platform-socket.io":
       optional: true
-  checksum: 10c0/338b2b8a30bcaba056304998a3bfd60fb486cd980eeeeb54af97f3f516d8e88fa3c637653c15933b87aa16a09d8f96d97f3852f0c57cb7cb18c81877ecce76bf
+  checksum: 10c0/ed9258809dcdfb5618c17e5820165cf66d951cc69be86345c66c9e05ac85ffb8dc7dda797e72da826b544ec2de8b5a8bda8066619d1d2f200605e28beb93ee0d
   languageName: node
   linkType: hard
 
